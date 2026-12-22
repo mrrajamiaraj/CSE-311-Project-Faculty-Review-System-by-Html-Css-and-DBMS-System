@@ -105,10 +105,10 @@ CREATE TABLE `reviews` (
 --
 
 INSERT INTO `reviews` (`id`, `s_id`, `t_id`, `course_name`, `rate_grading`, `rate_learning`, `rate_professor`, `comment`) VALUES
-(22, 2231018642, 101, 'cse215', 5, 5, 5, 'teaching style was very good and understandable\r\n'),
-(25, 2231018642, 101, 'cse215', 1, 1, 1, 'not good'),
-(26, 2231018642, 101, 'cse215', 5, 5, 5, 'very good'),
-(27, 2231018642, 101, 'cse215', 4, 4, 4, 'good'),
+(22, 10023, 101, 'cse215', 5, 5, 5, 'teaching style was very good and understandable\r\n'),
+(25, 10023, 101, 'cse215', 1, 1, 1, 'not good'),
+(26, 10023, 101, 'cse215', 5, 5, 5, 'very good'),
+(27, 10023, 101, 'cse215', 4, 4, 4, 'good'),
 (28, 10001, 20001, 'CSE101', 4, 4, 5, 'Great professor, very knowledgeable and engaging lectures.'),
 (29, 10002, 20001, 'CSE101', 3, 4, 4, 'Good course but needs better explanations on difficult topics.'),
 (31, 10004, 20002, 'CSE102', 4, 4, 4, 'Interesting subject, but the pace of the course was a bit fast.'),
@@ -137,8 +137,8 @@ INSERT INTO `reviews` (`id`, `s_id`, `t_id`, `course_name`, `rate_grading`, `rat
 (55, 10008, 20010, 'CSE302', 5, 5, 5, 'Very good at explaining difficult concepts in a simple manner.'),
 (56, 10009, 20010, 'CSE302', 4, 4, 4, 'The course was interesting, but it could benefit from more hands-on projects.'),
 (57, 10010, 20010, 'CSE302', 5, 5, 5, 'Prof. Tania is very experienced, and her lectures are clear and engaging.'),
-(58, 2231018642, 20001, 'CSE303', 5, 4, 4, 'teaching quality was good but curves a lot'),
-(59, 2231018642, 101, 'cse215', 4, 3, 5, 'well');
+(58, 10023, 20001, 'CSE303', 5, 4, 4, 'teaching quality was good but curves a lot'),
+(59, 10023, 101, 'cse215', 4, 3, 5, 'well');
 
 -- --------------------------------------------------------
 
@@ -161,7 +161,7 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `name`, `email`, `department`, `password`, `type`, `university_name`) VALUES
-(0, 'Admin', 'Admin@gmail.com', 'Admin', '0', 'admin', 'North South'),
+(0, 'Admin', 'admin@example.com', 'Admin', '0', 'admin', 'North South'),
 (10001, 'Arif Hasan', 'arif.hasan@email.com', 'Computer Science', 'Arif', 'student', 'North South'),
 (10002, 'Nabila Akter', 'nabila.akter@email.com', 'Business Administration', 'Nabila', 'student', 'IUB'),
 (10004, 'Sadia Jahan', 'sadia.jahan@email.com', 'Law', 'Sadia', 'student', 'BRAC'),
@@ -182,8 +182,8 @@ INSERT INTO `students` (`id`, `name`, `email`, `department`, `password`, `type`,
 (10019, 'Shahidul Islam', 'shahidul.islam@email.com', 'Mechanical Engineering', 'Shahidul', 'student', 'AIUB'),
 (10020, 'Lamia Akter', 'lamia.akter@email.com', 'Biotechnology', 'Lamia', 'student', 'BRAC'),
 (10021, 'masum billah', 'masum@email.com', 'Chinese', 'masum', 'student', 'University of Dhaka'),
-(22334456, 'Raja Mia RAj', 'Raja.Mia@northsouth.edu', 'ECE', 'raja', 'student', 'North South'),
-(2231018642, 'Md. Mofidul Hassan', 'mofidul.hassan@northsouth.edu', 'ECE', 'mofid', 'student', 'North South');
+(10022, 'Sample Student One', 'student.one@example.com', 'ECE', 'demo-one', 'student', 'North South'),
+(10023, 'Sample Student Two', 'student.two@example.com', 'ECE', 'demo-two', 'student', 'North South');
 
 -- --------------------------------------------------------
 
@@ -204,10 +204,10 @@ CREATE TABLE `teacher` (
 --
 
 INSERT INTO `teacher` (`id`, `name`, `dept`, `university_name`, `initial`) VALUES
-(101, 'Muhammad Safayet', 'ECE', 'North South', 'MUO'),
-(102, 'Muhammad Elahi', 'ECE', 'IUB', 'MLE'),
-(104, 'Mehedi Pobitro', 'English', 'BRAC', 'ad'),
-(105, 'Silvia', 'ECE', 'North South', 'MPA'),
+(101, 'Sample Teacher One', 'ECE', 'North South', 'ST1'),
+(102, 'Sample Teacher Two', 'ECE', 'IUB', 'ST2'),
+(104, 'Sample Teacher Three', 'English', 'BRAC', 'ad'),
+(105, 'Sample Teacher Four', 'ECE', 'North South', 'ST4'),
 (20001, 'Dr. Arif Rahman', 'Computer Science', 'North South', 'AR01'),
 (20002, 'Prof. Nabila Chowdhury', 'Business Administration', 'IUB', 'NC02'),
 (20003, 'Dr. Rakib Hossain', 'Electrical Engineering', 'AIUB', 'RH03'),
@@ -218,7 +218,7 @@ INSERT INTO `teacher` (`id`, `name`, `dept`, `university_name`, `initial`) VALUE
 (20008, 'Prof. Farhana Sultana', 'Accounting', 'BRAC', 'FS08'),
 (20009, 'Dr. Nafis Chowdhury', 'Marketing', 'North South', 'NC09'),
 (20010, 'Prof. Tania Begum', 'Architecture', 'IUB', 'TB10'),
-(200024, 'Md Ishan Arefin Hoissain', 'ECE', 'North South', 'IAH');
+(200024, 'Sample Teacher Five', 'ECE', 'North South', 'ST5');
 
 -- --------------------------------------------------------
 
